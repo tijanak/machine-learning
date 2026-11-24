@@ -26,22 +26,7 @@ conda-meta/
 .env.*
 !.env.example
 
-# Large datasets, models & media (adjust extensions to fit your project)
-*.csv
-*.tsv
-*.parquet
-*.feather
-*.h5
-*.hdf5
-*.pkl
-*.pickle
-*.joblib
-*.pt
-*.pth
-*.onnx
-*.bin
-*.zip
-*.tar.gz
+
 
 # OS & editor files
 .DS_Store
