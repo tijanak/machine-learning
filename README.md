@@ -85,8 +85,8 @@ source .venv/bin/activate
 **Conda option (Anaconda / Miniconda):**
 
 ```bash
-conda create -n road-accidents python=3.11
-conda activate road-accidents
+conda create -n ml python=3.11
+conda activate ml
 ```
 
 ### 3. Install dependencies
