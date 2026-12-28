@@ -18,9 +18,9 @@ A machine learning project that predicts how severe a traffic accident is likely
 
 1. Exploratory data analysis (EDA)
 2. Data cleaning and preprocessing (missing values, encoding, scaling)
-3. Handling class imbalance (if present)
-4. Model training and comparison (e.g. Logistic Regression, Random Forest, Gradient Boosting)
-5. Evaluation (accuracy, precision, recall, F1-score, confusion matrix)
+3. Handling class imbalance
+4. Model training and comparison
+5. Evaluation
 6. Feature importance and interpretation
 
 ## Tech stack (add as we go on)
@@ -109,15 +109,7 @@ jupyterlab
 ### 4. Download the dataset
 
 1. Open the [dataset page on Kaggle](https://www.kaggle.com/datasets/atharvasoundankar/road-accidents-dataset) and click **Download**.
-2. Unzip the file and place the CSV in the `data/raw/` folder:
-
-```text
-data/
-└── raw/
-    └──road_accident_data.csv
-```
-
-> The `data/` folder is not tracked by Git (see `.gitignore`), so every team member downloads the dataset locally.
+2. Unzip the file and place the CSV in the root folder.
 
 ## Running the project
 
@@ -133,29 +125,7 @@ Or classic Notebook:
 jupyter notebook
 ```
 
-## Project structure (add as we go on, think about organisation)
 
-```text
-.
-├── data/
-│   ├── raw/              # original dataset (not tracked)
-│   └── processed/        # cleaned data (not tracked)
-├── notebooks/            # Jupyter notebooks
-├── src/                  # reusable Python code (optional)
-├── models/               # saved trained models
-├── requirements.txt
-└── README.md
-```
-
-## Git Workflow & Branch Rules
-
-To keep `main` stable, please follow these rules when contributing:
-
-1. **No Direct Pushes to `main`:** All work must go through a Pull Request.
-2. **Create a Feature Branch:** Always branch from `main` for your task (e.g., `git checkout -b feature/eda`).
-3. **Open a Pull Request (PR):** Once your task is ready, push your branch and open a PR targeting `main`.
-4. **Approval Required:** Every PR must be reviewed and approved by another team member before merging.
-5. **Clear Notebook Outputs:** Before committing, clear large outputs (*Kernel → Restart & Clear Outputs*) to keep diffs small.
 
 ## Troubleshooting
 
@@ -171,7 +141,7 @@ To keep `main` stable, please follow these rules when contributing:
 
 ## Team
 
-| Member      | Role    |
+| Member      | Index    |
 | ----------- | ------- |
-| Tijana Kvaić| TBD     |
-| Maša Đelić  | TBD     |
+| Tijana Kvaić| 2041     |
+| Maša Đelić  | 2353     |
